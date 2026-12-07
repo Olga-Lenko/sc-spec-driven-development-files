@@ -1,0 +1,39 @@
+:root {
+  --bg: #f7f9fb;
+  --fg: #1c2733;
+  --accent: #0a7c86;
+  --max-width: 48rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  line-height: 1.6;
+}
+
+header,
+main,
+footer {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+}
+
+header {
+  color: var(--accent);
+  border-bottom: 1px solid #dde3ea;
+}
+
+h1 {
+  color: var(--accent);
+}
+
+footer {
+  color: #66727f;
+}
